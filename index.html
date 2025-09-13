@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>main page</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body style="background-color: rgba(121, 4, 38, 0.676);">
+    <center>
+    <div id="firstpage">
+        <div id="one"> Shape Generator</div>
+        <div id="two"> Select Shape and Enter Number</div>
+<input type="radio" id="Circle" name="shape" style="width: 10px; height: 30px;"> Circle
+<input type="radio" id="Square" name="shape" style="width: 10px; height: 30px;"> Square
+<input type="radio" id="Rectangle" name="shape" style="width: 10px; height: 30px;"> Rectangle
+
+
+        <div id="three">
+        <input type="number" id="three1" placeholder="      Enter a number">
+        <button id="Generate" onclick=" shape() "> Generate</button>
+
+        <div id="answer"></div>
+        </div>
+    </center>
+    </div>
+ 
+    
+    <script src="app.js"></script>
+</body>
+</html>
